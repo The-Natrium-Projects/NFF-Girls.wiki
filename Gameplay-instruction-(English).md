@@ -37,7 +37,7 @@ Wither Skeleton Girl
 
 ### Item-giving process
 
-Right click the mob with certain types of item on the main hand to give. When given, the mob's "befriending progress" (or "progress" below) will increase depending on the item type. The initial value is 0, and when it reaches 1, the process is done. (This doesn't always mean to successfully befriend. Sometimes other processes start after this.)
+Right click the mob with certain types of item on the main hand to give. Sometimes the giving action also requires other conditions e.g. player's effects or equipments. When given, the mob's "befriending progress" (or "progress" below) will increase depending on the item type. The initial value is 0, and when it reaches 1, the process is done. (This doesn't always mean to successfully befriend. Sometimes other processes start after this.)
 
 Usually there are both cheap and expensive items to give. Cheap items will push the progress very slightly (usually <10%, sometimes even <1%). Expensive items usually push the progress >10% and, if you're lucky enough, even >50% or immediate success.
 
