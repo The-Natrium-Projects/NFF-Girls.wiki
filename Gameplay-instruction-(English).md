@@ -1,7 +1,5 @@
 # *Days with Monster Girls* gameplay instruction
 
-
-
 ## Wiki Version info
 
 ### Current version: 
@@ -14,6 +12,7 @@
 
 ### *WARNING: everything is experimental now!!! Keep your backup to prevent data-breaking on unexpected errors.*
 
+##### Note: the wiki update may lag behind the game. Check the version wiki is supporting.
 
 
 ## Supported mobs
