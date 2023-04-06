@@ -43,6 +43,8 @@ Usually there are both cheap and expensive items to give. Cheap items will push 
 
 If giving succeeded, the mob will generate glint (green star) particles. If failed because of cooldown, the mob will generate smoke particles. Each time the progress increases by 20%, the mob will generate 1 heart particle.
 
+If other conditions are fulfilled but failed because of hostility (has ever been hosile recently), the mob will generate angry particles on given. (Some mobs ignore hostility.)
+
 #### Interruption
 
 Something may interrupt the process. Once interrupted, the progress will drop back to 0 and everything have to restart. At this time the mob will generate angry particles.
