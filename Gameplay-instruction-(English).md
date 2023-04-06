@@ -4,9 +4,9 @@
 
 ### Current version: 
 
-#### 0.0.0-snapshot.4 (1.18.2)
+#### 0.0.0-snapshot.6 (1.18.2)
 
-#### 0.1.0-snapshot.5 (1.19.2)
+#### 0.1.0-snapshot.7 (1.19.2)
 
 
 
@@ -50,6 +50,8 @@ Something may interrupt the process. Once interrupted, the progress will drop ba
 Bauble system adds several additional "Bauble" slots. These Bauble slots allows to put only specific items (described on each mob below) and make some effects depending on the item inside.
 
 In DWMG, mobs' Bauble slots are labelled with gem icon.
+
+Currently the items types accepted are experimental and will change later. 
 
 ## Mob details
 
