@@ -45,7 +45,11 @@ Usually there are both cheap and expensive items to give. Cheap items will push 
 
 Something may interrupt the process. Once interrupted, the progress will drop back to 0 and everything have to restart.
 
+## Bauble System
 
+Bauble system adds several additional "Bauble" slots. These Bauble slots allows to put only specific items (described on each mob below) and make some effects depending on the item inside.
+
+In DWMG, mobs' Bauble slots are labelled with gem icon.
 
 ## Mob details
 
@@ -77,13 +81,19 @@ Shift + Right click to open inventory. You can customize their armor and hand it
 
 (The 2 interaction ways are available for all mobs unless other noted.)
 
-There are 2 extra slots (gem icon), and you can put diamond inside, but any related features are not added so far.
-
 They can be healed by using *Soul Powder* (+5) or *Soul Apple* (+15). (Same for all vanilla undead mob girls.)
 
 ##### Features
 
 Currently converting to Drowned is not added because Drowned Girl is not finished. If the Zombie Girl is converted from a Husk Girl, it can be converted back by using a sponge to it.
+
+##### Baubles
+
+Slot amount: 2
+
+*Crystal of Death*: ATK +2
+
+*Netherite Ingot*: Armor +2
 
 
 
@@ -111,6 +121,14 @@ The secondary weapon slot (sword icon) enables the skeleton to automatically swa
 
 It can convert to Stray Girl in Powder Snow.
 
+##### Baubles
+
+Slot amount: 1
+
+*Crystal of Death*: ATK +2
+
+*Netherite Ingot*: Armor +2
+
 
 
 #### Husk Girl (HMaG)
@@ -127,7 +145,13 @@ Identical to Zombie Girl.
 
 It can convert to Zombie Girl in water. The converted Zombie Girl can be recovered to Husk by using a sponge to it.
 
+##### Baubles
 
+Slot amount: 2
+
+*Crystal of Death*: ATK +2
+
+*Netherite Ingot*: Armor +2
 
 ### Stray Girl
 
@@ -143,7 +167,13 @@ Identical to Skeleton Girl.
 
 If it's converted from a Skeleton, it can be converted back by using Flint and Steel.
 
+##### Baubles
 
+Slot amount: 1
+
+*Crystal of Death*: ATK +2
+
+*Netherite Ingot*: Armor +2
 
 ### Wither Skeleton Girl
 
@@ -163,7 +193,13 @@ Simple Item-giving process. Items accepted:
 
 Identical to Skeleton Girl.
 
+##### Baubles
 
+Slot amount: 1
+
+*Crystal of Death*: ATK +2
+
+*Netherite Ingot*: Armor +2
 
 #### Creeper Girl (HMaG)
 
@@ -199,8 +235,6 @@ On combat, it will try exploding on enemies if having ammo, and try close combat
 
 Its explosion can kill the player, but cannot kill other befriended mobs (including tamed animals e.g. vanilla wolves), leaving 1 HP.
 
-
-
 #### Ender Executor
 
 ##### Befriending
@@ -221,11 +255,17 @@ Once you get >8 blocks away, the process will be interrupted and it will become 
 
 ##### Interaction
 
-You can customize its hand items. There's a block slot (cube icon) and 2 additional item slots (gem icon) which are unimplemented.
+You can customize its hand items. There's a block slot (cube icon) and 2 additional Bauble slots.
 
 It can be healed with Eye of Ender(5).
 
-### 
+##### Baubles
+
+Slot amount: 2
+
+*Crystal of Death*: ATK +2
+
+*Netherite Ingot*: Armor +2
 
 ## Foods
 
@@ -270,4 +310,3 @@ It can be obtained by eating Ender Pie.
 ### Soul Carpet
 
 A variation of Carpet. Player standing on it will get Undead Affinity effect (which immediately expires once player steps out).
-
