@@ -14,7 +14,7 @@ Fixed world timers ticking twice each frame (i.e. timers running 2x faster).
 
 Disabled /summon command for raw befriended mobs which may cause unknown errors.
 
-Added 15 min forgiving cooldown to undead mobs.
+Added 15 min forgiving cooldown to undead mobs. After forgiving, they will not keep hostile when player has Undead Affinity effect. 
 
 ### 0.0.0-snapshot.4
 
@@ -68,7 +68,7 @@ Fixed world timers ticking twice each frame (i.e. timers running 2x faster).
 
 Disabled /summon command for raw befriended mobs which may cause unknown errors.
 
-Added 15 min forgiving cooldown to undead mobs.
+Added 15 min forgiving cooldown to undead mobs. After forgiving, they will not keep hostile when player has Undead Affinity effect. 
 
 ### 0.1.0-snapshot.5
 
