@@ -41,6 +41,8 @@ Right click the mob with certain types of item on the main hand to give. Sometim
 
 Usually there are both cheap and expensive items to give. Cheap items will push the progress very slightly (usually <10%, sometimes even <1%). (Please note that it has a cooldown time each item given.) Expensive items usually push the progress >10% and, if you're lucky enough, even >50% or immediate success.
 
+If giving succeeded, the mob will generate glint (green star) particles. If failed because of cooldown, the mob will generate smoke particles. Each time the progress increases by 20%, the mob will generate 1 heart particle.
+
 #### Interruption
 
 Something may interrupt the process. Once interrupted, the progress will drop back to 0 and everything have to restart.
