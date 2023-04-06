@@ -2,9 +2,9 @@
 
 
 
-## Version info
+## Wiki Version info
 
-### Latest version: 
+### Latest supported version: 
 
 #### 0.0.0-snapshot.4 (1.18.2)
 
