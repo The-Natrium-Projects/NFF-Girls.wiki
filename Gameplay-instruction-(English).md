@@ -45,7 +45,7 @@ If giving succeeded, the mob will generate glint (green star) particles. If fail
 
 #### Interruption
 
-Something may interrupt the process. Once interrupted, the progress will drop back to 0 and everything have to restart.
+Something may interrupt the process. Once interrupted, the progress will drop back to 0 and everything have to restart. At this time the mob will generate angry particles.
 
 ## Bauble System
 
