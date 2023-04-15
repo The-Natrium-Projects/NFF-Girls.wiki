@@ -4,6 +4,8 @@
 
 ### 0.0.0-snapshot.7
 
+**WARNING: BACKUP BEFORE UPDATING!!! This update contains save data format change. If it contains any problem porting old save data to new format, the data may break!!!**
+
 Added Drowned Girl support.
 
 Added Mob Respawner.
