@@ -66,6 +66,18 @@ Added befriending Zombie Girl, Husk Girl and Skeleton Girl support.
 
 ## 1.19.2
 
+### 0.1.0-snapshot.8
+
+**WARNING: BACKUP BEFORE UPDATING!!! This update contains save data format change. If it contains any problem porting old save data to new format, the data may break!!!**
+
+Added Drowned Girl support.
+
+Added Mob Respawner.
+
+Fixed Creeper Girl wrong AI behaviors.
+
+Fixed befriended mobs starting to attack immediately after switching AI state.
+
 ### 0.1.0-snapshot.7
 
 Fixed Golems being hostile to befriended mobs. Now they're neutral.
