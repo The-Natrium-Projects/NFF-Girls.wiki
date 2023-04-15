@@ -76,8 +76,6 @@ Added Mob Respawner.
 
 Fixed Creeper Girl wrong AI behaviors.
 
-Fixed befriended mobs starting to attack immediately after switching AI state.
-
 ### 0.1.0-snapshot.7
 
 Fixed Golems being hostile to befriended mobs. Now they're neutral.
