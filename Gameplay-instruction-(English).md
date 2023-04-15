@@ -4,16 +4,15 @@
 
 ### Current version: 
 
-#### 0.0.0-snapshot.6 (1.18.2)
+#### 0.0.0-snapshot.7 (1.18.2)
 
-#### 0.1.0-snapshot.7 (1.19.2)
+#### 0.1.0-snapshot.8 (1.19.2)
 
 
 
 ### *WARNING: everything is experimental now!!! Keep your backup to prevent data-breaking on unexpected errors.*
 
 ##### Note: the wiki update may lag behind the game. Check the version wiki is supporting.
-
 
 ## Supported mobs
 
@@ -32,6 +31,8 @@ Ender Executor
 Stray Girl
 
 Wither Skeleton Girl
+
+Drowned Girl
 
 ## General befriending methods
 
@@ -159,6 +160,36 @@ Slot amount: 2
 
 *Netherite Ingot*: Armor +2
 
+
+
+#### Drowned Girl (HMaG)
+
+##### Befriending
+
+Identical to Zombie Girls.
+
+##### Interaction
+
+Identical to Zombie Girls.
+
+##### Features
+
+Drowned Girls can swim in water like vanilla Drowned. A known issue is they move very slowly in shallow water (1-2 blocks depth). You may make it teleport on following to remove it from shallow water, as a temporary solution.
+
+If a Drowned Girl is converted from Zombie Girl, it can be converted back by using a sponge.
+
+##### Baubles
+
+Slot amount: = 2
+
+*Crystal of Death*: ATK +2
+
+*Netherite Ingot*: Armor +2
+
+*Conduit*: Moving speed 3x in water (apply only once)
+
+
+
 ### Stray Girl
 
 ##### Befriending
@@ -180,6 +211,8 @@ Slot amount: 1
 *Crystal of Death*: ATK +2
 
 *Netherite Ingot*: Armor +2
+
+
 
 ### Wither Skeleton Girl
 
@@ -206,6 +239,8 @@ Slot amount: 1
 *Crystal of Death*: ATK +2
 
 *Netherite Ingot*: Armor +2
+
+
 
 #### Creeper Girl (HMaG)
 
@@ -241,7 +276,9 @@ On combat, it will try exploding on enemies if having ammo, and try close combat
 
 Its explosion can kill the player, but cannot kill other befriended mobs (including tamed animals e.g. vanilla wolves), leaving 1 HP.
 
-#### Ender Executor
+
+
+#### Ender Executor (HMaG)
 
 ##### Befriending
 
@@ -316,3 +353,14 @@ It can be obtained by eating Ender Pie.
 ### Soul Carpet
 
 A variation of Carpet. Player standing on it will get Undead Affinity effect (which immediately expires once player steps out).
+
+
+
+## Items
+
+### Respawner
+
+An item dropped on befriended mob die to respawn the mob. Only owner can pick up and use it to respawn.
+
+The dropped respawner item entities are invulnerable (except to creative player or /kill), and don't expire. If it drops into the void, it will be lifted up and find a solid ground to place. If there's no solid ground, it will get floating. 
+
