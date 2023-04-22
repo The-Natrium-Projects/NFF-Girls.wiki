@@ -2,7 +2,7 @@
 
 ## 1.18.2
 
-### 0.0.0-snapshot.7
+### 0.0.0-snapshot.8
 
 Added Hornet support.
 
