@@ -78,6 +78,18 @@ Added befriending Zombie Girl, Husk Girl and Skeleton Girl support.
 
 ## 1.19.2
 
+### 0.0.0-snapshot.9
+
+**WARNING: It is known that mobs LOSE THE OWNER INFORMATION on updating to this version. Now ownerless mob from this bug will be owned by the first player interacted with it.**
+
+**WARNING: BACKUP BEFORE UPDATING!!! This update contains save data format change. If it contains any problem porting old save data to new format, the data may break!!!**
+
+Added Hornet support.
+
+Fixed Creeper Girl befriending still succeeding when player is killed by the final 12-ranged explosion.
+
+Fixed befriendable mob not forgiving player after 15 min.
+
 ### 0.1.0-snapshot.8
 
 **WARNING: BACKUP BEFORE UPDATING!!! This update contains save data format change. If it contains any problem porting old save data to new format, the data may break!!!**
