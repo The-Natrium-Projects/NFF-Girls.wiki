@@ -4,15 +4,17 @@
 
 ### Current version: 
 
-#### 0.0.0-snapshot.7 (1.18.2)
+#### 0.0.0-snapshot.8 (1.18.2)
 
-#### 0.1.0-snapshot.8 (1.19.2)
+#### 0.1.0-snapshot.9 (1.19.2)
 
 
 
 ### *WARNING: everything is experimental now!!! Keep your backup to prevent data-breaking on unexpected errors.*
 
 ##### Note: the wiki update may lag behind the game. Check the version wiki is supporting.
+
+
 
 ## Supported mobs
 
@@ -34,6 +36,10 @@ Wither Skeleton Girl
 
 Drowned Girl
 
+Hornet
+
+
+
 ## General befriending methods
 
 ### Item-giving process
@@ -46,9 +52,13 @@ If giving succeeded, the mob will generate glint (green star) particles. If fail
 
 If other conditions are fulfilled but failed because of hostility (has ever been hostile recently), the mob will generate angry particles on given. (Some mobs ignore hostility.)
 
+
+
 #### Interruption
 
 Something may interrupt the process. Once interrupted, the progress will drop back to 0 and everything have to restart. At this time the mob will generate angry particles.
+
+
 
 ## Bauble System
 
@@ -57,6 +67,8 @@ Bauble system adds several additional "Bauble" slots. These Bauble slots allows 
 In DWMG, mobs' Bauble slots are labelled with gem icon.
 
 Currently the items types accepted are experimental and will change later. 
+
+
 
 ## Mob details
 
@@ -102,6 +114,8 @@ Slot amount: 2
 
 *Netherite Ingot*: Armor +2
 
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
+
 
 
 #### Skeleton Girl (HMaG)
@@ -136,6 +150,8 @@ Slot amount: 1
 
 *Netherite Ingot*: Armor +2
 
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
+
 
 
 #### Husk Girl (HMaG)
@@ -159,6 +175,8 @@ Slot amount: 2
 *Crystal of Death*: ATK +2
 
 *Netherite Ingot*: Armor +2
+
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
 
@@ -188,6 +206,8 @@ Slot amount: = 2
 
 *Conduit*: Moving speed 3x in water (apply only once)
 
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
+
 
 
 ### Stray Girl
@@ -211,6 +231,8 @@ Slot amount: 1
 *Crystal of Death*: ATK +2
 
 *Netherite Ingot*: Armor +2
+
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
 
@@ -239,6 +261,8 @@ Slot amount: 1
 *Crystal of Death*: ATK +2
 
 *Netherite Ingot*: Armor +2
+
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
 
@@ -278,7 +302,7 @@ Its explosion can kill the player, but cannot kill other befriended mobs (includ
 
 
 
-#### Ender Executor (HMaG)
+### Ender Executor (HMaG)
 
 ##### Befriending
 
@@ -298,7 +322,7 @@ Once you get >8 blocks away, the process will be interrupted and it will become 
 
 ##### Interaction
 
-You can customize its hand items. There's a block slot (cube icon) and 2 additional Bauble slots.
+You can customize its hand items. There's a block slot (cube icon, not available now) and 2 additional Bauble slots.
 
 It can be healed with Eye of Ender(5).
 
@@ -306,9 +330,43 @@ It can be healed with Eye of Ender(5).
 
 Slot amount: 2
 
-*Crystal of Death*: ATK +2
+*Netherite Ingot*: Armor +2
+
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
+
+##### 
+
+### Hornet
+
+##### Befriending
+
+With general item-giving process.
+
+During the whole process, there must be at least 8 Honey Blocks in the 9x9x9 area around it. (As it can fly, probably you need far more than 8 Honey Blocks.) Once there is <8, it will be interrupted. If it damaged you, there will be 60s cooldown during which you cannot give item, but no interruption.
+
+Accepted Items:
+
+*Honey Bottle*: 0.04 - 0.08 (leaving a glass bottle)
+
+*Honey Block*: 0.08 - 0.16
+
+##### Interaction
+
+You can customize its hand items.
+
+It can be healed with *Honey Bottle* (5), *Honeycomb*(10), *Honey Block*(15) and *Mysterious Petal* (to max).
+
+##### Baubles
+
+Slot amount: 2
 
 *Netherite Ingot*: Armor +2
+
+*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
+
+
+
+
 
 ## Foods
 
@@ -363,4 +421,3 @@ A variation of Carpet. Player standing on it will get Undead Affinity effect (wh
 An item dropped on befriended mob die to respawn the mob. Only owner can pick up and use it to respawn.
 
 The dropped respawner item entities are invulnerable (except to creative player or /kill), and don't expire. If it drops into the void, it will be lifted up and find a solid ground to place. If there's no solid ground, it will get floating. 
-
