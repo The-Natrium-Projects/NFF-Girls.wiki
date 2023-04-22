@@ -4,6 +4,14 @@
 
 ### 0.0.0-snapshot.7
 
+Added Hornet support.
+
+Fixed Creeper Girl befriending still succeeding when player is killed by the final 12-ranged explosion.
+
+Fixed befriendable mob not forgiving player after 15 min.
+
+### 0.0.0-snapshot.7
+
 **WARNING: BACKUP BEFORE UPDATING!!! This update contains save data format change. If it contains any problem porting old save data to new format, the data may break!!!**
 
 Added Drowned Girl support.
