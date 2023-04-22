@@ -4,6 +4,10 @@
 
 ### 0.0.0-snapshot.8
 
+**WARNING: It is known that mobs LOSE THE OWNER INFORMATION on updating to this version. Now the first player interacting will own the mob.**
+
+**WARNING: BACKUP BEFORE UPDATING!!! This update contains save data format change. If it contains any problem porting old save data to new format, the data may break!!!**
+
 Added Hornet support.
 
 Fixed Creeper Girl befriending still succeeding when player is killed by the final 12-ranged explosion.
