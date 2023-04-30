@@ -2,6 +2,14 @@
 
 ## 1.18.2
 
+### 0.0.0-snapshot.9
+
+Remade the Bauble System and changed the accepted items.
+
+Added Baubles: Soul Amulet, Amulet of Resistance, Healing Jade, Aqua Jade, Poisonous Thorn.
+
+Added Equipment: Necromancer's Hat, Sunhat.
+
 ### 0.0.0-snapshot.8
 
 **WARNING: It is known that mobs LOSE THE OWNER INFORMATION on updating to this version. Now ownerless mob from this bug will be owned by the first player interacted with it.**
