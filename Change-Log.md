@@ -2,6 +2,12 @@
 
 ## 1.18.2
 
+### 0.0.0-snapshot.10
+
+Fixed Ender Executor befriending interruption on the mob attacking the player.
+
+Now Ender Executor befriending will interrupt if it failed to attack the player (no matter blocked with Shield or not) within 10 seconds.
+
 ### 0.0.0-snapshot.9
 
 Remade the Bauble System and changed the accepted items.
@@ -86,6 +92,12 @@ Added befriending Zombie Girl, Husk Girl and Skeleton Girl support.
 
 ## 1.19.2
 
+### 0.0.0-snapshot.11
+
+Fixed Ender Executor befriending interruption on the mob attacking the player.
+
+Now Ender Executor befriending will interrupt if it failed to attack the player (no matter blocked with Shield or not) within 10 seconds.
+
 ### 0.1.0-snapshot.10
 
 Remade the Bauble System and changed the accepted items.
@@ -151,8 +163,3 @@ Rollbacked HMaG dependency to 6.1.0.
 ### 0.1.0-snapshot.3
 
 Ported from 1.18.2 - 0.0.0-snapshot.3.
-
-
-
-
-
