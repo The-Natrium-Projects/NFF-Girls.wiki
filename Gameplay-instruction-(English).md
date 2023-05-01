@@ -4,9 +4,9 @@
 
 ### Current version: 
 
-#### 0.0.0-snapshot.8 (1.18.2)
+#### 0.0.0-snapshot.10 (1.18.2)
 
-#### 0.1.0-snapshot.9 (1.19.2)
+#### 0.1.0-snapshot.11 (1.19.2)
 
 
 
@@ -62,11 +62,9 @@ Something may interrupt the process. Once interrupted, the progress will drop ba
 
 ## Bauble System
 
-Bauble system adds several additional "Bauble" slots. These Bauble slots allows to put only specific items (described on each mob below) and make some effects depending on the item inside.
+Bauble system adds several additional "Bauble" slots. These Bauble slots allows to put only specific items and make some effects depending on the item inside.
 
-In DWMG, mobs' Bauble slots are labelled with gem icon.
-
-Currently the items types accepted are experimental and will change later. 
+In DWMG, mobs' Bauble slots are labelled with gem icon. For effects, see "Bauble Items" below.
 
 
 
@@ -76,7 +74,7 @@ Currently the items types accepted are experimental and will change later.
 
 ##### Befriending
 
-Using simple item-giving process. Each item given, there's 10s cooldown.
+Using simple item-giving process. (Item giving cooldown 10s)
 
 Accepted items and corresponding progress increase:
 
@@ -102,19 +100,11 @@ Shift + Right click to open inventory. You can customize their armor and hand it
 
 They can be healed by using *Soul Powder* (+5) or *Soul Apple* (+15). (Same for all vanilla undead mob girls.)
 
+They have 2 bauble slots. (Save for Husks and Drowneds.)
+
 ##### Features
 
 Currently converting to Drowned is not added because Drowned Girl is not finished. If the Zombie Girl is converted from a Husk Girl, it can be converted back by using a sponge to it.
-
-##### Baubles
-
-Slot amount: 2
-
-*Crystal of Death*: ATK +2
-
-*Netherite Ingot*: Armor +2
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
 
@@ -122,7 +112,7 @@ Slot amount: 2
 
 ##### Befriending
 
-Simple item-giving process.
+Simple item-giving process. (Item giving cooldown 10s)
 
 *Soul Cake Slice*: 1% for 1.00, 4% for 3/4, 15% for 1/2, 80% for 1/4.
 
@@ -136,21 +126,13 @@ Same to Zombie Girl.
 
 You can customize their armors, hand items (bow and shield icons) and secondary weapon (sword icon, described below). There is an arrow slot (arrow icon), and you must put arrows inside to enable shooting, and they will consume arrows to shoot.
 
+Their have 1 bauble slot. (Same for Strays and Wither Skeletons.)
+
 ##### Features
 
 The secondary weapon slot (sword icon) enables the skeleton to automatically swap the weapons on close combat and shooting. When the enemy is too close or the arrows run out, it will try swapping to the sword/tool in the secondary weapon slot for close combat. If the enemy is far away and it has arrows, it will also try swapping to the bow.
 
 It can convert to Stray Girl in Powder Snow.
-
-##### Baubles
-
-Slot amount: 1
-
-*Crystal of Death*: ATK +2
-
-*Netherite Ingot*: Armor +2
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
 
@@ -167,16 +149,6 @@ Identical to Zombie Girl.
 ##### Features
 
 It can convert to Zombie Girl in water. The converted Zombie Girl can be recovered to Husk by using a sponge to it.
-
-##### Baubles
-
-Slot amount: 2
-
-*Crystal of Death*: ATK +2
-
-*Netherite Ingot*: Armor +2
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
 
@@ -196,21 +168,9 @@ Drowned Girls can swim in water like vanilla Drowned. A known issue is they move
 
 If a Drowned Girl is converted from Zombie Girl, it can be converted back by using a sponge.
 
-##### Baubles
-
-Slot amount: = 2
-
-*Crystal of Death*: ATK +2
-
-*Netherite Ingot*: Armor +2
-
-*Conduit*: Moving speed 3x in water (apply only once)
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
-
-### Stray Girl
+#### Stray Girl (HMaG)
 
 ##### Befriending
 
@@ -224,27 +184,19 @@ Identical to Skeleton Girl.
 
 If it's converted from a Skeleton, it can be converted back by using Flint and Steel.
 
-##### Baubles
-
-Slot amount: 1
-
-*Crystal of Death*: ATK +2
-
-*Netherite Ingot*: Armor +2
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
-
-### Wither Skeleton Girl
+#### Wither Skeleton Girl (HMaG)
 
 ##### Befriending
 
-Simple Item-giving process. Items accepted:
+Simple Item-giving process. (Item giving cooldown 10s)
+
+Items accepted:
 
 *Soul Cake Slice*: 1% for 0.60, 4% for 0.45, 15% for 0.30, 80% for 0.15.
 
-*Nether Star*: 20% for 1.00%, 80% for 0.50.
+*Nether Star*: 20% for 1.00, 80% for 0.50.
 
 *Soul Powder*: 0.005 ~ 0.01.
 
@@ -254,23 +206,13 @@ Simple Item-giving process. Items accepted:
 
 Identical to Skeleton Girl.
 
-##### Baubles
-
-Slot amount: 1
-
-*Crystal of Death*: ATK +2
-
-*Netherite Ingot*: Armor +2
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
 
 
-
-### Creeper Girl (HMaG)
+#### Creeper Girl (HMaG)
 
 ##### Befriending
 
-Firstly, do the item-giving process.
+Firstly, do the item-giving process. (Item giving cooldown 5s)
 
 Accepted items:
 
@@ -294,6 +236,8 @@ You can manually charge it by using a Particle of Lightning to it. If it's charg
 
 It can be healed with Redstone (5), Gunpowder(5) and Redstone Block(15).
 
+Creeper Girls don't have bauble slots.
+
 ##### Features
 
 On combat, it will try exploding on enemies if having ammo, and try close combat if having a weapon on the main hand.
@@ -302,13 +246,15 @@ Its explosion can kill the player, but cannot kill other befriended mobs (includ
 
 
 
-### Ender Executor (HMaG)
+#### Ender Executor (HMaG)
 
 ##### Befriending
 
 First, look at it to make it be angry with you. When it's less than 8 blocks away, the process starts.
 
-During the process the mob will always be hostile to you. You must do the item-giving process while getting attacked.
+During the process the mob will always be hostile to you. You must do the item-giving process while getting attacked. (Item giving cooldown 15s)
+
+If it failed to attack you (no matter if blocked with shield) for 10s, it will be interrupted.
 
 Accepted items:
 
@@ -326,21 +272,13 @@ You can customize its hand items. There's a block slot (cube icon, not available
 
 It can be healed with Eye of Ender(5).
 
-##### Baubles
 
-Slot amount: 2
 
-*Netherite Ingot*: Armor +2
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
-
-##### 
-
-### Hornet
+#### Hornet (HMaG)
 
 ##### Befriending
 
-With general item-giving process.
+With general item-giving process. (Item giving cooldown 10s)
 
 During the whole process, there must be at least 8 Honey Blocks in the 9x9x9 area around it. (As it can fly, probably you need far more than 8 Honey Blocks.) Once there is <8, it will be interrupted. If it damaged you, there will be 60s cooldown during which you cannot give item, but no interruption.
 
@@ -356,15 +294,7 @@ You can customize its hand items.
 
 It can be healed with *Honey Bottle* (5), *Honeycomb*(10), *Honey Block*(15) and *Mysterious Petal* (to max).
 
-##### Baubles
-
-Slot amount: 2
-
-*Netherite Ingot*: Armor +2
-
-*Fruit of Insomnia*: Max HP +60, ATK +6 (only at night)
-
-
+It has 2 bauble slots.
 
 
 
@@ -388,6 +318,8 @@ Tip: it's probably unadvisable to eat raw Enderberries. It's much more useful as
 
 A food providing nutrition 16 and 30s Ender Protection effect.
 
+
+
 ## Effects
 
 ### Undead Affinity
@@ -406,11 +338,13 @@ If you drop into the void with this effect, you'll be pulled up to Y=64. If ther
 
 It can be obtained by eating Ender Pie.
 
+
+
 ## Blocks
 
 ### Soul Carpet
 
-A variation of Carpet. Player standing on it will get Undead Affinity effect (which immediately expires once player steps out).
+A variation of Carpet. Player standing on it will get Undead Affinity effect which immediately expires once player steps out, including jumping up.
 
 
 
@@ -420,4 +354,48 @@ A variation of Carpet. Player standing on it will get Undead Affinity effect (wh
 
 An item dropped on befriended mob die to respawn the mob. Only owner can pick up and use it to respawn.
 
-The dropped respawner item entities are invulnerable (except to creative player or /kill), and don't expire. If it drops into the void, it will be lifted up and find a solid ground to place. If there's no solid ground, it will get floating. 
+The dropped respawner item entities are invulnerable (except to creative player or /kill), and don't expire. If it drops into the void, it will be lifted up and find a solid ground to place. If there's no solid ground, it will get floating.
+
+
+
+### Bauble Items
+
+#### Soul Amulet
+
+Max HP +10, ATK +3 (Only for undead mobs)
+
+#### Amulet of Resistance
+
+Armor +4, Speed -20%
+
+#### Fruit of Insomnia (HMaG)
+
+Max HP +60, ATK +8 (Only at night, not repeatable)
+
+#### Healing Jade
+
+Persistently healing 0.1 HP per second.
+
+#### Aqua Jade
+
+Speed 4x in water (Only for Drowned Girls, not repeatable)
+
+#### Poisonous Thorn
+
+Adding Poison III instead of II on attacking. (Only for Hornet)
+
+
+
+### Armors
+
+#### Sunhat
+
+Allowing undead mobs not to burn under sun without durability damage. Undead mobs wearing Sunhat will also performs normally under sun, instead of trying to avoid sun as the highest priority.
+
+It's other properties are identical to Leather Helmet.
+
+#### Necromancer's Hat
+
+A helmet giving the wearer Effects Strength II, Haste II, Undead Affinity and **Wither I**.  If the wearer is standing on the Soul Carpet, it will not catch Wither effect.
+
+It's other properties are identical to Leather Helmet.
