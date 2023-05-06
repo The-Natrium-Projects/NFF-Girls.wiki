@@ -2,6 +2,10 @@
 
 ## 1.18.2
 
+### 0.0.1-alpha
+
+Extracted BefriendMobs API out as a lib. Now this mod needs [[BefriendMobs API](https://legacy.curseforge.com/project/838733/files/curseforge.com/minecraft/mc-mods/befriendmobs-api)](https://legacy.curseforge.com/project/838733/files/curseforge.com/minecraft/mc-mods/befriendmobs-api) as dependency.
+
 ### 0.0.0-snapshot.10
 
 Fixed Ender Executor befriending interruption on the mob attacking the player.
@@ -92,7 +96,11 @@ Added befriending Zombie Girl, Husk Girl and Skeleton Girl support.
 
 ## 1.19.2
 
-### 0.0.0-snapshot.11
+### 0.1.1-alpha
+
+Extracted BefriendMobs API out as a lib. Now this mod needs [[BefriendMobs API](https://legacy.curseforge.com/project/838733/files/curseforge.com/minecraft/mc-mods/befriendmobs-api)](https://legacy.curseforge.com/project/838733/files/curseforge.com/minecraft/mc-mods/befriendmobs-api) as dependency.
+
+### 0.1.0-snapshot.11
 
 Fixed Ender Executor befriending interruption on the mob attacking the player.
 
