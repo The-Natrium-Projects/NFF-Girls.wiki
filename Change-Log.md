@@ -4,7 +4,7 @@
 
 ### 0.0.1-alpha
 
-Extracted BefriendMobs API out as a lib. Now this mod needs [[BefriendMobs API](https://legacy.curseforge.com/project/838733/files/curseforge.com/minecraft/mc-mods/befriendmobs-api)](https://legacy.curseforge.com/project/838733/files/curseforge.com/minecraft/mc-mods/befriendmobs-api) as dependency.
+Extracted BefriendMobs API out as a lib. Now this mod needs [BefriendMobs API(https://legacy.curseforge.com/project/838733/files/curseforge.com/minecraft/mc-mods/befriendmobs-api)] as dependency.
 
 ### 0.0.0-snapshot.10
 
