@@ -6,7 +6,7 @@
 
 Extracted BefriendMobs API out as a lib. Now this mod needs BefriendMobs API as dependency.
 
-(As BefriendMobs API hasn't been approved in CurseForge, the .jar files are also available in Github: https://github.com/SodiumZH/Days-with-Monster-Girls/tree/1.18.2/files)
+(Before BefriendMobs API is approved in CurseForge, the .jar files are available in Github: https://github.com/SodiumZH/Days-with-Monster-Girls/tree/1.18.2/files)
 
 ### 0.0.0-snapshot.10
 
@@ -102,7 +102,7 @@ Added befriending Zombie Girl, Husk Girl and Skeleton Girl support.
 
 Extracted BefriendMobs API out as a lib. Now this mod needs BefriendMobs API as dependency.
 
-(As BefriendMobs API hasn't been approved in CurseForge, the .jar files are also available in Github: https://github.com/SodiumZH/Days-with-Monster-Girls/tree/1.18.2/files)
+(Before BefriendMobs API is approved in CurseForge, the .jar files are available in Github: https://github.com/SodiumZH/Days-with-Monster-Girls/tree/1.18.2/files)
 
 ### 0.1.0-snapshot.11
 
