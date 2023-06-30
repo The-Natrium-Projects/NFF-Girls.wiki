@@ -4,9 +4,9 @@
 
 ### Current version: 
 
-#### 0.0.5 (1.18.2)
+#### 0.0.8 (1.18.2)
 
-#### 0.1.5 (1.19.2)
+#### 0.1.8.1 (1.19.2)
 
 
 
@@ -40,7 +40,11 @@ Hornet
 
 Necrotic Reaper
 
-Banshee
+Banshee (0.0.5 / 0.1.5)
+
+Ghastly Seeker (0.0.6 / 0.1.6)
+
+
 
 
 
@@ -121,6 +125,8 @@ Each time an item is successfully given, glint particles will appear. Each time 
 Once you provoked them and/or lost the Undead Affinity effect, the process will be interrupted.
 
 ##### Interaction
+
+To interact, player must have a Commanding Wand on either hand. (0.0.6 / 0.1.6)
 
 Right click to switch the AI state among Wait, Follow and Wander. 
 
@@ -342,7 +348,9 @@ If you get >32 blocks away from it, the process will be interrupted.
 
 ##### Interaction
 
-To interact with it, you must either wear a Necromancer's Hat or hold a Necromancer's Wand on either hand. Otherwise you'll not be able to switch its AI state or open the inventory GUI, and it will refuse to follow you or attack your targets. The requirements are removed if its favorability reaches 90.
+To interact with it, you must either wear a Necromancer's Hat or hold a Necromancer's Wand on either hand. Otherwise ~~you'll not be able to switch its AI state or open the inventory GUI, and~~ it will refuse to follow you or attack your targets. The requirements are removed if its favorability reaches 90.
+
+Necromancer's Wand is required instead of Commanding Wand to switch AI state and open the GUI.
 
 You can customize its hand items. The main hand only accept hoes as weapon. (Non-weapon items are also acceptable, but not taking any effect.)  The offhand slot doesn't accept anything so far. (Will be added in the future.)
 
@@ -379,6 +387,24 @@ When it's off-hand is holding a flower, it will apply effects of the Suspicious 
 It can be healed by using *Soul Powder* (+5) or *Soul Apple* (+15). (Same as vanilla undead mob girls.)
 
 It has 3 bauble slots.
+
+
+
+#### Ghastly Seeker (HMaG) (0.0.6 / 0.1.6)
+
+##### Befriending
+
+Using item-giving process. Accepted items are identical to Skeleton Girls.
+
+Ghastly Seekers are befriendable only when they're in the Overworld and can see sky.
+
+##### Interaction
+
+It has 4 bauble slots.
+
+It requires ammo to fire. The ammo slot (explosive icon) accepts either Fire Charges or Blasting Bottles (HMaG). When using Fire Charges, the explosions of the fireballs have normal power and don't break blocks. When using Blasting Bottles, the explosions have 1.5x normal power and break blocks.
+
+The base explosion power is 1. Each ATK point adds extra 0.1 to the power. 
 
 
 
@@ -450,11 +476,17 @@ The dropped respawner item entities are invulnerable (except to creative player 
 
 #### Soul Amulet
 
-Max HP +10, ATK +3, sun immunity (Wearable only for undead mobs)
+(Wearable only for undead mobs)
+
+Lv. 1: Max HP +10, ATK +3, sun immunity 
+
+Lv. 2: Max HP +15, ATK +5, sun immunity
 
 #### Amulet of Resistance
 
-Armor +4, Speed -10%, sun immunity for undead mobs
+Lv. 1: Armor +4, Speed -10%, sun immunity for undead mobs
+
+Lv. 2: Armor +6, Speed -10%, sun immunity for undead mobs
 
 #### Fruit of Insomnia (HMaG)
 
@@ -463,6 +495,12 @@ Max HP +60, ATK +8 (Only working at night, applying only once)
 #### Healing Jade
 
 Persistently healing 0.1 HP per second.
+
+#### Life Jade
+
+Lv. 1: Max HP +5, persistently healing 0.15 HP per second
+
+Lv. 2: Max HP +10, persistently healing 0.2 HP per second
 
 #### Aqua Jade
 
@@ -492,15 +530,35 @@ It's durability is identical to Iron Helmet, and other properties are identical 
 
 ### Weapons & Tools
 
+#### Commanding Wand
+
+Hold on either hand to switch mobs' AI state and open the GUI.
+
+Use this item to (right click) an Evil Crystal Block to set all mobs' AI state to Follow in the 32x32x32 area centered by the block, and simultaneously move all respawners in the area onto the block.
+
+
+
+#### Evil Magnet
+
+Use this item to an Evil Crystal Block to move all respawner in the world onto the block.
+
+It has 8 durability and can be repaired on anvil with Evil Crystal. Moving each Respawner costs 1 durability.
+
+
+
 #### Necromancer's Wand
 
-On usage it can shoot a magic ball which adds Wither III for 5s on hitting living entity. If the user is wearing a Necromancer's Hat, it will add Wither IV instead of III. 
+~~On usage it can shoot a magic ball which adds Wither III for 5s on hitting living entity. If the user is wearing a Necromancer's Hat, it will add Wither IV instead of III. (Changed: 0.1.8 / 0.0.8)~~  
 
-The target will NOT regard the effect of Necromancer's Wand as your attack, so it will not cause your target's hatred.
+On usage it shoots a magic ball which blasts on hitting blocks or entities, and give Wither III effect for 10 s to living entities within 1.5 blocks away. If the shooter is wearing Necromancer's Hat, it will apply Wither IV.
+
+If the magic ball hits a living entity directly, the Wither level will increase by 1.
+
+For owning befriended Necrotic Reapers, it doesn't give Wither but positive effects. The mob will be healed by 2 or 4 (directly hit). If shooter is wearing Necromancer's Hat, it will be healed by 3 or 6 (directly hit) and get Strength II effect for 10s or 15s (directly hit).
 
 Each time used, the user will take a damage of 2.
 
-Durability: 64 (accepting Unbreaking enchantment)
+Durability: 64 (accepting Unbreaking and Mending enchantment)
 
 It will be unable to use if leaving only 1 durability, preventing it from breaking. 
 
