@@ -1,1 +1,1 @@
-Welcome to the Days-with-Monster-Girls (DWMG) wiki!
+Welcome to the NFF-Girls wiki!
