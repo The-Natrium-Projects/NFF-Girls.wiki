@@ -66,7 +66,7 @@ Representing a single `ItemStack`. The format is same as Item, but not supportin
 
 #### Enchantment
 
-Representing an enchantment with a level. Now it supports only a single enchantment of a single level. It should be a JSON Object with: 
+Representing an enchantment of a level. Now it supports only a single enchantment of a single level. It should be a JSON Object with: 
 
 * `"key"` (String, required): The registry key of the enchantment.
 
