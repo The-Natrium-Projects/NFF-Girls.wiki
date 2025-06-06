@@ -153,7 +153,7 @@ The `"convert"` action adds an entry in which the mob receives some currency and
 
 #### `"enchantmentBook"`
 
-The `"enchantmentBook"` action an entry in which the mob receives some currency and converts a vanilla Book to an Enchantment Book. Now it only supports a specific single enchantment and level.
+The `"enchantmentBook"` action adds an entry in which the mob receives some currency and converts a vanilla Book to an Enchantment Book. Now it only supports a specific single enchantment and level.
 
 * `"enchantment"` (Enchantment, required): The enchantment it should provide.
 
