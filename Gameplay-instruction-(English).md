@@ -1,5 +1,7 @@
 # *Days with Monster Girls* gameplay instruction
 
+# Note: This instruction is out-of-date and to be removed. Please refer to in-game instruction book instead.
+
 ## Wiki Version info
 
 ### Current version: 
