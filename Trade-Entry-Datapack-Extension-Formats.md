@@ -1,7 +1,7 @@
 NFF: Girls' trade system is extendable by datapack. The following are the data format:
 
 ## Trade Entry Collections
-The "Trade Entry Collection" is a set of trade entries. Trade Entry Collections are **not** specific for mobs. They're just collections of entries. Method to define or extend Trade Entry Collections are described in sections below.
+The "Trade Entry Collection" is a set of trade entries. Trade Entry Collections are **not** specific for mobs. They're just collections of entries. Methods to define or extend Trade Entry Collections are described in sections below.
 
 Each entry collection has a `ResourceLocation` as key for identification. This key is separated with the entity type key. Note that this key is **just an identifier** and doesn't mean anything. However, each entity type will have a collection with identical key standing for the entity type's unique trade entry collection.
 
