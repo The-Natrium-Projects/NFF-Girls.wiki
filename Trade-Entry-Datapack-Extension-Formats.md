@@ -29,9 +29,11 @@ Then `"nffgirls:hmag_zombie_girl"` will use the new collection `"some_mod:some_c
 
 It's safe to add unexisting collections, and they'll simply be ignored. Removal of existing collections is not supported.
 
+Note that the path is always `data/nffgirls/trades/trade_registry.json`, and the namespace is always `nffgirls` but not your own mod ID if you're creating an extension mod.
+
 ## Defining and extending new collections
 
-To define new collections, just create a new `json` with path: `data/{mod_id}/trades/{path}.json`. This will create a new "Trade Entry Collection" with key `"{mod_id}:{path}"`.
+To define new collections, create a new `json` with path: `data/{mod_id}/trades/{path}.json`. This will create a new "Trade Entry Collection" with key `"{mod_id}:{path}"`.
 
 To extend existing collections, create a `json` with the same name as your target collection. For example, `data/{mod_id}/trades/{path}.json` will extend collection `"{mod_id}:{path}"`. If multiple mods and datapacks are defining/extending a same collection, all added entries will be merged together.
 
