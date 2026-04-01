@@ -27,7 +27,7 @@ To extend more collections, just add a datapack with another `data/nffgirls/trad
 ```
 Then `"nffgirls:hmag_zombie_girl"` will use the new collection `"some_mod:some_collection"` in addition to the two collections above.
 
-It's safe to add unexisting collections, and they'll just be ignored. 
+It's safe to add unexisting collections, and they'll simply be ignored. Removal of existing collections is not supported.
 
 ## Defining and extending new collections
 
